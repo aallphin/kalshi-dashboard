@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T14:04:32.217510+00:00",
-  "generated_at_display": "December 03, 2026 at 02:04 PM UTC",
+  "generated_at": "2026-12-04T09:22:30.540243+00:00",
+  "generated_at_display": "December 04, 2026 at 09:22 AM UTC",
   "summary": {
     "total_trades": 8,
     "won": 3,
@@ -21,38 +21,18 @@
     "fees_note": "Trading fees are not yet subtracted from P/L."
   },
   "recent_7_days": {
-    "trades": 1,
+    "trades": 0,
     "won": 0,
-    "lost": 1,
+    "lost": 0,
     "open": 0,
     "void": 0,
     "win_rate": 0.0,
-    "invested": 70.67,
-    "profit": -70.67,
-    "payout": 0.0,
-    "roi": -100.0,
-    "avg_bet": 70.67,
-    "trades_list": [
-      {
-        "ticker": "KXMVECROSSCATEGORY0-S2026DJN5CBWOYLAGUSV3-FRH3YHAZ7",
-        "side": "yes",
-        "sport": "Multi-Sport",
-        "bet_type": "Cross-Category Parlay",
-        "count": 547.84,
-        "price_dollars": 0.129,
-        "cost": 70.67,
-        "fills_count": 1,
-        "sell_proceeds": 0.0,
-        "settle_payout": 0.0,
-        "payout": 0.0,
-        "profit": -70.67,
-        "net_contracts": 547.84,
-        "outcome_status": "lost",
-        "trade_date": "2026-11-26T18:41:32.939160+00:00",
-        "month": "Nov 2026",
-        "month_sort": "2026-11"
-      }
-    ]
+    "invested": 0,
+    "profit": 0,
+    "payout": 0,
+    "roi": 0.0,
+    "avg_bet": 0.0,
+    "trades_list": []
   },
   "open_trades": [],
   "by_sport": [
