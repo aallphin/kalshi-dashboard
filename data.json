@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T22:59:05.150628+00:00",
-  "generated_at_display": "January 01, 2027 at 10:59 PM UTC",
+  "generated_at": "2027-01-02T03:59:16.487481+00:00",
+  "generated_at_display": "January 02, 2027 at 03:59 AM UTC",
   "summary": {
     "total_trades": 4,
     "won": 0,
@@ -21,17 +21,17 @@
     "fees_note": "Trading fees are not yet subtracted from P/L."
   },
   "recent_7_days": {
-    "trades": 3,
+    "trades": 2,
     "won": 0,
-    "lost": 3,
+    "lost": 2,
     "open": 0,
     "void": 0,
     "win_rate": 0.0,
-    "invested": 94.28,
-    "profit": -94.28,
+    "invested": 71.1,
+    "profit": -71.1,
     "payout": 0.0,
     "roi": -100.0,
-    "avg_bet": 31.43,
+    "avg_bet": 35.55,
     "trades_list": [
       {
         "ticker": "KXMVECROSSCATEGORY-S2026V7IC5PCRSI7JIYKL-Y3BERZCL7",
@@ -68,25 +68,6 @@
         "net_contracts": 138.98,
         "outcome_status": "lost",
         "trade_date": "2026-12-27T21:59:54.002666+00:00",
-        "month": "Dec 2026",
-        "month_sort": "2026-12"
-      },
-      {
-        "ticker": "KXNFLGAME-26DEC25BUFDEN-DEN",
-        "side": "yes",
-        "sport": "NFL",
-        "bet_type": "Moneyline",
-        "count": 48.3,
-        "price_dollars": 0.48,
-        "cost": 23.18,
-        "fills_count": 1,
-        "sell_proceeds": 0.0,
-        "settle_payout": 0.0,
-        "payout": 0.0,
-        "profit": -23.18,
-        "net_contracts": 48.3,
-        "outcome_status": "lost",
-        "trade_date": "2026-12-25T23:58:41.875884+00:00",
         "month": "Dec 2026",
         "month_sort": "2026-12"
       }
